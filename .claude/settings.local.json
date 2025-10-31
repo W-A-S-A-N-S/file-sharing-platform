@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"C:\\Users\\choi\\work\\file-sharing-platform\" /b)",
+      "Bash(tree:*)",
+      "Bash(__pycache__)",
+      "Bash(*.db)",
+      "Bash(C:Userschoiworkfile-sharing-platform)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
